@@ -153,7 +153,7 @@ $conn->close();
     <div class="login-card">
         <div class="login-header">
             <i class="fas fa-stethoscope d-block"></i>
-            <h4>Login SPFC</h4>
+            <h4>Testing Login SPFC</h4>
             <p>Sistem Pakar Penyakit Forward Chaining</p>
         </div>
         <div class="login-body">
